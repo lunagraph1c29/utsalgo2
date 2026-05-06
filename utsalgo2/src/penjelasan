@@ -1,0 +1,5 @@
+Bubleshort itu ngurutin contoh id inventaris dengan ngebandingin yang disampingnya secara berulang
+kalo binary search nyari posisi id caranya ngebagi jadi 2 bagian
+Contoh: Pada bisnis Fotocopy Berkah, ID barang [105, 101, 108, 103, 102] diurutkan menjadi [101, 102, 103, 105, 108] buar nyari id 103 nya cepet.
+di bubleshort pake swapped jadi bisa langsung stop kalo udah urut
+pake hitungan mid = left + (right - left) / buat ngehindari overflow kalo datanya dalam jumlah besar
